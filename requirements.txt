@@ -1,0 +1,7 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+pydantic>=2.0.0
+sacrebleu>=2.4.0
+
